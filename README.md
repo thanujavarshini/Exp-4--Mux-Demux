@@ -1,4 +1,4 @@
-<img width="1600" height="900" alt="WhatsApp Image 2026-12-02 at 12 30 30 PM (1)" src="https://github.com/user-attachments/assets/819e2446-c710-496b-b0e6-2ee9dd2b80f2" /># Exp-4-Mux-Demux
+
 # Design and Verification of 2:1 Multiplexer and 1:2 Demultiplexer
 ## Aim
 To design and verify a 2:1 Multiplexer and a 1:2 Demultiplexer using Verilog HDL.
